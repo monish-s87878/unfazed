@@ -72,7 +72,7 @@ async function bootstrap() {
 
   const PORT = Number(process.env.PORT || 3000);
   httpServer.listen(PORT, '0.0.0.0', () => {
-    console.log(`Unfazed full-stack server running on http://0.0.0.0:${PORT}`);
+    console.log(`Unfazed full-stack server running on http://localhost:${PORT}`);
   });
 }
 
